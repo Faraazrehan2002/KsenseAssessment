@@ -1,3 +1,4 @@
+import "dotenv/config";
 import fetch, { Headers } from "node-fetch";
 
 const BASE = "https://assessment.ksensetech.com";

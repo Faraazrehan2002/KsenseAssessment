@@ -6,6 +6,7 @@
         "start": "tsx submitAssessment.ts"
     },
     "dependencies": {
+        "dotenv": "^17.2.3",
         "node-fetch": "^3.3.2"
     },
     "devDependencies": {
